@@ -1,1 +1,0 @@
-[Ссылка на видео Citywalls 2](https://disk.yandex.ru/i/htAAi7ned4wCcQ)
